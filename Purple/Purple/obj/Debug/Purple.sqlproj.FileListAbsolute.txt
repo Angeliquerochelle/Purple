@@ -1,0 +1,10 @@
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\PurpleShop\Purple\Purple\bin\Debug\Purple.dacpac
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\PurpleShop\Purple\Purple\bin\Debug\Purple.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\PurpleShop\Purple\Purple\bin\Debug\Purple.pdb
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\PurpleShop\Purple\Purple\obj\Debug\Purple.sqlproj.AssemblyReference.cache
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\PurpleShop\Purple\Purple\obj\Debug\Purple.dll
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\PurpleShop\Purple\Purple\obj\Debug\Purple.pdb
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\PurpleShop\Purple\Purple\obj\Debug\Model.xml
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\PurpleShop\Purple\Purple\obj\Debug\refactor.xml
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\PurpleShop\Purple\Purple\obj\Debug\postdeploy.sql
+C:\Users\ANGELIQUE ROCHELLE\Desktop\THIRD\PurpleShop\Purple\Purple\obj\Debug\predeploy.sql
